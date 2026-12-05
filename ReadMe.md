@@ -12,4 +12,3 @@
 ![](https://streak-stats.demolab.com/?user=syedwahajali2&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=syedwahajali2&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
