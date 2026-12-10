@@ -1,5 +1,5 @@
 # 💫 About Me:
-## About Me<br><br>Hi, I'm Wahaj from Hyderabad, Pakistan. I'm a developer working towards becoming an AI/LLM engineer.<br><br>I started with Python and automation, and now I'm learning how large language models work, including RAG, fine-tuning and AI agents. I like building small projects to practice what I learn, and I try to make them useful for real businesses.<br><br>Right now I'm focused on:<br>- Getting stronger in Python<br>- Learning how to build with LLMs<br>- Building automation tools for businesses like dental clinics<br><br><br><br>I'll keep adding my projects and notes here as I learn.<br><br>
+## About Me<br><br>Hi, I'm Wahaj<br><br>I started with Python and automation, and now I'm learning how large language models work, including RAG, fine-tuning and AI agents. I like building small projects to practice what I learn, and I try to make them useful for real businesses.<br><br>Right now I'm focused on:<br>- Getting stronger in Python<br>- Learning how to build with LLMs<br>- Building automation tools for businesses like dental clinics<br><br><br><br>I'll keep adding my projects and notes here as I learn.<br><br>
 
 
 ## 🌐 Socials:
